@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sunfold Energy | Rooftop solar for homes and businesses</title>
+<meta name="claude:search" content="Concept company website for a fictional solar installer. Visitors read about services and process, estimate system size from their electricity use, and try a demo quote form.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f7f8;--ink:#10283a;--mute:#4d6474;--card:#fff;--line:#cfdde3;--sun:#ffc233;--deep:#0e3a5c;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0c1a25;--ink:#e8f1f5;--mute:#9fb6c4;--card:#132635;--line:#264052;--deep:#123f63}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c1a25;--ink:#e8f1f5;--mute:#9fb6c4;--card:#132635;--line:#264052;--deep:#123f63}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.08}
+h1{font-size:clamp(2.5rem,7vw,4.8rem);font-weight:800}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;margin-bottom:28px}
+.w{max-width:1100px;margin:auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:18px}
+nav b{font:800 1.3rem "Bricolage Grotesque",sans-serif}
+nav a{color:var(--ink);text-decoration:none;margin-left:18px}
+section{padding-block:64px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;align-items:center}
+.hero p{color:var(--mute);margin:20px 0 28px;max-width:46ch}
+.btn{display:inline-block;background:var(--sun);color:#10283a;font:600 1rem Figtree,sans-serif;padding:13px 24px;border:0;border-radius:6px;text-decoration:none;cursor:pointer}
+.sky{background:var(--deep);border-radius:200px 200px 12px 12px;padding:50px 30px 30px;overflow:hidden}
+.sun{width:100px;height:100px;border-radius:50%;background:var(--sun);margin:0 auto 34px}
+.panels{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;transform:perspective(500px) rotateX(32deg)}
+.panels i{aspect-ratio:3/4;background:#1d6190;border:2px solid #9cc7e0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
+.grid div{border-top:4px solid var(--sun);padding-top:16px}
+.grid p{color:var(--mute);margin-top:8px}
+.calc{background:var(--deep);color:var(--on)}
+input[type=range]{width:100%;accent-color:var(--sun);margin:14px 0 26px}
+output{display:block;font:800 clamp(2rem,6vw,3.4rem) "Bricolage Grotesque",sans-serif;color:var(--sun)}
+ol{padding-left:22px;max-width:640px}li{margin-bottom:16px}
+form{display:grid;gap:12px;max-width:520px}
+form input,form textarea{font:inherit;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--mute);font-size:.9rem}
+</style>
+</head>
+<body>
+<nav class="w"><b>Sunfold Energy</b><span><a href="#services">Services</a><a href="#estimate">Estimate</a><a href="#contact">Contact</a></span></nav>
+<main>
+<section class="w hero">
+<div><h1>Put your roof to work</h1><p>We design, install and maintain solar systems for homes and businesses, so more of your power comes from your own rooftop.</p><a class="btn" href="#contact">Get a free quote</a></div>
+<div class="sky" aria-hidden="true"><div class="sun"></div><div class="panels"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+<section class="w" id="services"><h2>What we do</h2><div class="grid">
+<div><h3>Home solar</h3><p>Systems sized to your household’s use, with battery backup if you need power through outages.</p></div>
+<div><h3>Business solar</h3><p>Rooftop and ground-mounted arrays for shops, offices and warehouses.</p></div>
+<div><h3>Maintenance</h3><p>Panel cleaning, inverter checks and repairs to keep output steady.</p></div>
+</div></section>
+<section class="calc" id="estimate"><div class="w"><h2>How big a system do you need?</h2>
+<label for="u">Monthly electricity use: <strong id="uv">600</strong> units (kWh)</label>
+<input id="u" type="range" min="100" max="3000" step="50" value="600">
+<output id="kw">5.0 kW</output><p id="pn">About 9 panels of 580 W. A rough guide only; a site survey confirms the size.</p></div></section>
+<section class="w"><h2>From first call to switch-on</h2><ol>
+<li><strong>Site survey.</strong> We check your roof, shading and recent bills.</li>
+<li><strong>Design and quote.</strong> You get a layout, equipment list and fixed price.</li>
+<li><strong>Installation.</strong> Our team mounts, wires and tests the system.</li>
+<li><strong>Aftercare.</strong> We help with approvals and stay on call for service.</li>
+</ol></section>
+<section class="w" id="contact"><h2>Request a quote</h2>
+<form id="f">
+<input required placeholder="Your name" aria-label="Your name">
+<input required type="email" placeholder="Email" aria-label="Email">
+<textarea rows="4" placeholder="Tell us about your property" aria-label="Message"></textarea>
+<button class="btn">Send request</button>
+<p id="ok" role="status"></p>
+</form></section>
+</main>
+<footer><div class="w">Sunfold Energy is a fictional company. This is a concept website made for a design portfolio.</div></footer>
+<script>
+const u=document.getElementById('u');
+u.oninput=()=>{const k=u.value/120;document.getElementById('uv').textContent=u.value;document.getElementById('kw').textContent=k.toFixed(1)+' kW';document.getElementById('pn').textContent='About '+Math.ceil(k/0.58)+' panels of 580 W. A rough guide only; a site survey confirms the size.'};
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').textContent='This is a demo form, so nothing was sent.';e.target.reset()};
+</script>
+</body>
+</html>
